@@ -1,0 +1,21 @@
+# Requirements file for Microsoft Email & Password Validation System
+# Install with: pip install -r requirements.txt
+
+# Core dependencies
+dnspython>=2.3.0          # For DNS/MX record validation
+requests>=2.28.0          # For API calls and breach database checking
+
+# Optional dependencies for enhanced features
+pandas>=1.5.0             # For advanced CSV processing and data analysis
+openpyxl>=3.0.0          # For Excel file support
+xlrd>=2.0.0              # For reading Excel files
+
+# Development and testing dependencies (optional)
+pytest>=7.0.0            # For running tests
+pytest-cov>=4.0.0       # For test coverage
+black>=22.0.0            # For code formatting
+flake8>=5.0.0           # For code linting
+
+# Security and encryption (optional)
+cryptography>=3.4.8     # For password hashing and encryption
+bcrypt>=3.2.0           # For secure password hashing

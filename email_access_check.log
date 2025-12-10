@@ -1,0 +1,6 @@
+2025-12-10 18:53:26,886 - EmailAccessChecker - INFO - Added/updated access for john.doe@microsoft.com
+2025-12-10 18:53:26,891 - EmailAccessChecker - INFO - Added/updated access for jane.smith@outlook.com
+2025-12-10 18:53:26,895 - EmailAccessChecker - INFO - Added/updated access for admin@company.com
+2025-12-10 18:53:30,935 - EmailAccessChecker - INFO - Access check for john.doe@microsoft.com: GRANTED
+2025-12-10 18:53:34,975 - EmailAccessChecker - INFO - Access check for jane.smith@outlook.com: GRANTED
+2025-12-10 18:53:39,122 - EmailAccessChecker - INFO - Access check for admin@company.com: GRANTED

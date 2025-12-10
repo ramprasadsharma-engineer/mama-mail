@@ -1,0 +1,6 @@
+Email,Overall_Status,Email_Valid,Email_Errors,Domain_Category,Password_Valid,Password_Strength,Password_Score,Access_Granted,Access_Level,Access_Errors
+john.doe@microsoft.com,valid,True,,microsoft,True,excellent,87,N/A,N/A,N/A
+jane.smith@outlook.com,invalid,True,,microsoft,False,excellent,91,N/A,N/A,N/A
+invalid.email,invalid,False,Invalid email format,unknown,False,weak,11.53654682481227,N/A,N/A,N/A
+admin@company.com,invalid,False,Domain has no MX records,business,True,excellent,97,N/A,N/A,N/A
+user@nonexistent.domain,invalid,False,Domain does not resolve; Domain does not exist,other,False,weak,18.534505915042914,N/A,N/A,N/A

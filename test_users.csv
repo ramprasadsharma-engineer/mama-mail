@@ -1,0 +1,6 @@
+email,password
+john.doe@microsoft.com,SecurePass123!
+jane.smith@outlook.com,MyPassword2024
+invalid.email,12345
+admin@company.com,AdminP@ssw0rd!
+user@nonexistent.domain,password

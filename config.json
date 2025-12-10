@@ -1,0 +1,92 @@
+{
+  "description": "Configuration file for Microsoft Email & Password Validation System",
+  "version": "1.0.0",
+  "last_updated": "2024-12-10",
+  
+  "email_validation": {
+    "check_mx_records": true,
+    "check_domain_exists": true,
+    "allowed_domains": [
+      "microsoft.com",
+      "outlook.com",
+      "hotmail.com", 
+      "live.com",
+      "office.com"
+    ],
+    "blocked_domains": [
+      "tempmail.com",
+      "guerrillamail.com",
+      "10minutemail.com"
+    ]
+  },
+  
+  "password_validation": {
+    "min_password_length": 8,
+    "max_password_length": 128,
+    "require_uppercase": true,
+    "require_lowercase": true,
+    "require_digits": true,
+    "require_special": true,
+    "min_special_chars": 1,
+    "check_breach_database": false,
+    "allowed_special_chars": "!@#$%^&*()_+-=[]{}|;:,.<>?",
+    "password_history_check": false,
+    "max_repeated_chars": 2
+  },
+  
+  "access_validation": {
+    "access_database_path": "email_access.db",
+    "access_api_endpoint": null,
+    "access_csv_file": null,
+    "cache_timeout": 300,
+    "default_access_level": "read_only",
+    "require_active_status": true,
+    "check_expiry_dates": true,
+    "warn_expiry_days": 30
+  },
+  
+  "system_settings": {
+    "log_level": "INFO",
+    "log_file": "validation_system.log",
+    "max_log_size_mb": 50,
+    "backup_count": 5,
+    "output_format": "json",
+    "batch_size": 1000,
+    "timeout_seconds": 30
+  },
+  
+  "security_settings": {
+    "hash_passwords_in_logs": true,
+    "audit_logging": true,
+    "rate_limiting": {
+      "enabled": false,
+      "max_requests_per_hour": 1000
+    },
+    "encryption": {
+      "enabled": false,
+      "key_file": "encryption.key"
+    }
+  },
+  
+  "reporting": {
+    "generate_summary": true,
+    "export_detailed_results": true,
+    "include_recommendations": true,
+    "email_notifications": {
+      "enabled": false,
+      "smtp_server": "smtp.office365.com",
+      "smtp_port": 587,
+      "sender_email": "noreply@microsoft.com",
+      "recipients": []
+    }
+  },
+  
+  "microsoft_specific": {
+    "check_azure_ad": false,
+    "azure_tenant_id": "",
+    "use_graph_api": false,
+    "graph_api_endpoint": "https://graph.microsoft.com/v1.0",
+    "enforce_mfa": false,
+    "check_conditional_access": false
+  }
+}
